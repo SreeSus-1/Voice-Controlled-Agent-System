@@ -1,6 +1,3 @@
-# Voice-Controlled-Agent-System
-Enable voice input to interact with agents using speech-to-text
-
 
 # Voice-Controlled Agent System
 
@@ -20,34 +17,6 @@ Build a system that allows users to:
 - Generate structured agent responses
 - Convert the final response back into speech
 - Store conversation history as persistent memory
-
---------------------------------------------------
-
-SYSTEM WORKFLOW
-
-Voice Input
-    |
-    v
-Speech Recording
-    |
-    v
-Speech-to-Text (Whisper)
-    |
-    v
-Agent Orchestrator
-    |
-    |---- Research Agent
-    |---- Summarizer Agent
-    |---- Critic Agent
-    |
-    v
-Persistent Memory Storage
-    |
-    v
-Text-to-Speech Response
-    |
-    v
-Audio Output to User
 
 --------------------------------------------------
 
@@ -103,40 +72,11 @@ JSON (Persistent memory storage)
 
 --------------------------------------------------
 
-PROJECT STRUCTURE
-
-voice-controlled-agent-system
-|
-|-- agents
-|     |-- research_agent.py
-|     |-- summarizer_agent.py
-|     |-- critic_agent.py
-|
-|-- audio
-|     |-- input_audio.wav
-|     |-- response_audio.wav
-|
-|-- memory
-|     |-- conversation_memory.json
-|     |-- audio_logs.json
-|
-|-- utils
-|     |-- speech_to_text.py
-|     |-- text_to_speech.py
-|     |-- memory_store.py
-|
-|-- orchestrator.py
-|-- app.py
-|-- requirements.txt
-|-- README.md
-
---------------------------------------------------
-
 INSTALLATION
 
 Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/voice-controlled-agent-system.git
+git clone ""
 
 Navigate to the project folder
 
