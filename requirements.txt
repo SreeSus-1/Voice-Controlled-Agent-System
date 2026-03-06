@@ -1,0 +1,8 @@
+streamlit
+openai-whisper
+sounddevice
+scipy
+pyttsx3
+pandas
+plotly
+ollama
